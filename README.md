@@ -30,10 +30,12 @@ O repositório contém apenas o conteúdo do site (raiz = document root):
 ├── img/
 │   ├── hero/           # Frames da animação do hero (41 imagens)
 │   ├── carousel/       # Imagens do carrossel de projetos
-│   │   ├── trackbase.png
-│   │   ├── tikbot.png
-│   │   ├── acca.png
-│   │   └── gtsistema.png
+│   │   ├── trackbase-*.png        # pares escuro/claro (dashboard, admin, dispositivos)
+│   │   ├── tikbot-*.jpg
+│   │   ├── gtsistema-*.png
+│   │   ├── docassent-*.png        # dashboard, envelopes, assinatura
+│   │   ├── inteligencia-*.png     # painel, menções, autores (cliente, anonimizado)
+│   │   └── provedor-*.png         # painel, ordem de serviço, monitoramento (cliente, anonimizado)
 │   └── logo-gorila3.jpg
 ├── video/              # (legado, não utilizado)
 └── README.md
