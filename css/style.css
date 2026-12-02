@@ -1827,3 +1827,237 @@ a {
         animation: none !important;
     }
 }
+
+/* =========================================================================
+   ALOCAÇÃO DE DESENVOLVEDORES DEDICADOS
+   ========================================================================= */
+.alloc-section {
+    padding: 8rem 0;
+    background-color: var(--bg);
+    border-top: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+    scroll-margin-top: 70px;
+}
+
+.alloc-section .projects-header { margin-bottom: 4rem; }
+
+.alloc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+.alloc-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1.5rem 1.75rem;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    transition: border-color var(--transition-smooth), opacity 0.8s ease, transform 0.8s ease;
+}
+
+.alloc-card:hover { border-color: var(--accent); }
+
+.alloc-card-featured {
+    border: 2px solid var(--accent);
+    padding: calc(2rem - 1px) calc(1.5rem - 1px) calc(1.75rem - 1px);
+}
+
+.alloc-badge {
+    position: absolute;
+    top: 0;
+    right: 1.5rem;
+    transform: translateY(-50%);
+    padding: 0.25rem 0.7rem;
+    background: var(--accent);
+    color: var(--bg);
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.alloc-num {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    color: var(--text-muted);
+    margin-bottom: 1.25rem;
+}
+
+.alloc-name {
+    font-size: 1.6rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+    color: var(--text);
+    line-height: 1.25;
+}
+
+.alloc-level {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0.4rem 0 1.5rem;
+}
+
+.alloc-price {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.alloc-price strong {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.9rem;
+    color: var(--text);
+    letter-spacing: -1px;
+}
+
+.alloc-price span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.alloc-desc {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.25rem;
+}
+
+.alloc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    flex: 1;
+}
+
+.alloc-list li {
+    position: relative;
+    padding-left: 1.1rem;
+    font-size: 0.82rem;
+    color: var(--text);
+}
+
+.alloc-list li::before {
+    content: '◆';
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    font-size: 0.6rem;
+    color: var(--text-dim);
+}
+
+.alloc-cta {
+    width: 100%;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.alloc-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin: 2rem auto 0;
+    max-width: 960px;
+}
+
+.alloc-subtitle {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--text);
+    margin: 6rem 0 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.alloc-guarantees {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.alloc-guarantee {
+    padding: 1.75rem;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+}
+
+.alloc-guarantee h4,
+.alloc-step h4 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 0.6rem;
+}
+
+.alloc-guarantee p,
+.alloc-step p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.alloc-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.alloc-step {
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--accent);
+}
+
+.alloc-step-num {
+    display: block;
+    font-family: var(--font-heading);
+    font-weight: 900;
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+    color: var(--text-dim);
+    margin-bottom: 0.75rem;
+}
+
+@media (max-width: 1100px) {
+    .alloc-grid { grid-template-columns: repeat(2, 1fr); gap: 1.75rem 1.25rem; }
+}
+
+@media (max-width: 768px) {
+    .alloc-section { padding: 5rem 0; }
+    .alloc-grid,
+    .alloc-guarantees,
+    .alloc-steps { grid-template-columns: 1fr; }
+    .alloc-grid { gap: 1.75rem; }
+    .alloc-subtitle { margin-top: 4rem; }
+    .alloc-steps { gap: 2rem; }
+}
+
+/* Navbar com 4 links + CTA: compacta em tablet para não colidir com o logo */
+@media (min-width: 769px) and (max-width: 1100px) {
+    .navbar .container { padding: 0 1.25rem; }
+    .nav-links { gap: 1.1rem; }
+    .nav-link { font-size: 0.85rem; }
+    .nav-links .btn { padding: 0.7rem 1.1rem; font-size: 0.75rem; white-space: nowrap; }
+}
