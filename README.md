@@ -30,12 +30,13 @@ O repositório contém apenas o conteúdo do site (raiz = document root):
 ├── img/
 │   ├── hero/           # Frames da animação do hero (41 imagens)
 │   ├── carousel/       # Imagens do carrossel de projetos
-│   │   ├── trackbase-*.png        # pares escuro/claro (dashboard, admin, dispositivos)
+│   │   ├── vivasociety-*.png      # agendamento (site público), horários (site público), painel admin (ambiente local, dados fictícios)
 │   │   ├── tikbot-*.jpg
 │   │   ├── gtsistema-*.png
-│   │   ├── docassent-*.png        # dashboard, envelopes, assinatura
+│   │   ├── docassent-*.png        # assinar e revisar (signatário), dashboard, envelopes, assinatura (ambiente local, dados fictícios)
+│   │   ├── trackbase-*.png        # GUARDADOS SEM USO: case removido do portfólio por enquanto
 │   │   ├── inteligencia-*.png     # painel, menções, autores (cliente, anonimizado)
-│   │   └── provedor-*.png         # painel, ordem de serviço, monitoramento (cliente, anonimizado)
+│   │   └── provedor-*.png         # Gorila SPO: painel, ordem de serviço, monitoramento
 │   └── logo-gorila3.jpg
 ├── video/              # (legado, não utilizado)
 └── README.md
