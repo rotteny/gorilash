@@ -2061,3 +2061,25 @@ a {
     .nav-link { font-size: 0.85rem; }
     .nav-links .btn { padding: 0.7rem 1.1rem; font-size: 0.75rem; white-space: nowrap; }
 }
+
+/* Página alocacao.html: hero compacto + seção sem cabeçalho duplicado */
+.alloc-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 10rem 0 3rem;
+    background-color: var(--bg);
+}
+
+.alloc-hero .projects-header { margin-bottom: 0; }
+
+.alloc-hero + .alloc-section {
+    border-top: none;
+    padding-top: 3rem;
+}
+
+@media (max-width: 768px) {
+    .alloc-hero { padding: 7.5rem 0 2rem; }
+    .alloc-hero + .alloc-section { padding-top: 2rem; }
+}
+
+.nav-link[aria-current="page"]::after { transform: scaleX(1); }
