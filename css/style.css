@@ -623,7 +623,7 @@ a {
 .showcase {
     display: flex;
     flex-direction: column;
-    gap: 6rem;
+    gap: 3.5rem;
 }
 
 .showcase-item {
@@ -631,8 +631,7 @@ a {
     grid-template-columns: 1fr 1.2fr;
     gap: 4rem;
     align-items: center;
-    min-height: 70vh;
-    padding: 3rem 0;
+    padding: 1.5rem 0;
     will-change: transform, opacity;
 }
 
@@ -1474,7 +1473,7 @@ a {
         top: auto;
     }
 
-    .showcase { gap: 4rem; }
+    .showcase { gap: 2.5rem; }
 }
 
 @media (max-width: 768px) {
