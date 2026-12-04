@@ -17,21 +17,9 @@
         href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Montserrat:wght@400;600;800;900&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="css/style.css?v=19">
+    <meta name="color-scheme" content="light">
+    <link rel="stylesheet" href="css/style.css?v=20">
 
-    <!-- Set theme antes do render pra evitar flash -->
-    <script>
-        (function () {
-            try {
-                var saved = localStorage.getItem('gsh-theme');
-                var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-                var theme = saved || (prefersLight ? 'light' : 'dark');
-                document.documentElement.setAttribute('data-theme', theme);
-            } catch (e) {
-                document.documentElement.setAttribute('data-theme', 'dark');
-            }
-        })();
-    </script>
 </head>
 
 <body>
@@ -45,8 +33,7 @@
     <header class="navbar">
         <div class="container">
             <a href="#" class="logo-container">
-                <img src="img/logotipo-gorila-escuro.svg" alt="Gorila Software House" class="logo-mark logo-on-light">
-                <img src="img/logotipo-gorila-branco.svg" alt="" class="logo-mark logo-on-dark">
+                <img src="img/logotipo-gorila-escuro.svg" alt="Gorila Software House" class="logo-mark">
             </a>
 
             <nav class="nav-links">
@@ -55,15 +42,6 @@
                 <a href="#projetos" class="nav-link">Projetos</a>
                 <a href="#stats" class="nav-link">Números</a>
                 <a href="#contato" class="btn btn-primary">Fale Conosco</a>
-                <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro" type="button">
-                    <svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <circle cx="12" cy="12" r="4"></circle>
-                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
-                    </svg>
-                    <svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                </button>
             </nav>
         </div>
     </header>
@@ -444,8 +422,7 @@
             <div class="section-content footer-content">
                 <div class="footer-brand-giant">
                     <div class="logo-img-giant-wrapper">
-                        <img src="img/logo-gorila-mono-escuro.svg" alt="Gorila Software House" class="logo-img-giant logo-on-light">
-                        <img src="img/logo-gorila-mono-branco.svg" alt="" class="logo-img-giant logo-on-dark" aria-hidden="true">
+                        <img src="img/logo-gorila-mono-escuro.svg" alt="Gorila Software House" class="logo-img-giant">
                     </div>
                 </div>
 
@@ -521,7 +498,7 @@
         </div>
     </div>
 
-    <script src="js/main.js?v=4"></script>
+    <script src="js/main.js?v=5"></script>
 </body>
 
 </html>

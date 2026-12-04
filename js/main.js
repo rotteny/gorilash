@@ -428,31 +428,6 @@
     }
 
     /* =====================================================================
-       THEME TOGGLE (dark / light, persiste em localStorage)
-       ===================================================================== */
-    function initTheme() {
-        const root = document.documentElement;
-        const toggle = document.getElementById('themeToggle');
-
-        // Lê preferência salva ou usa preferência do sistema
-        const saved = (() => {
-            try { return localStorage.getItem('gsh-theme'); } catch (e) { return null; }
-        })();
-        const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-        const initial = saved || (prefersLight ? 'light' : 'dark');
-        root.setAttribute('data-theme', initial);
-
-        if (toggle) {
-            toggle.addEventListener('click', () => {
-                const current = root.getAttribute('data-theme') || 'dark';
-                const next = current === 'dark' ? 'light' : 'dark';
-                root.setAttribute('data-theme', next);
-                try { localStorage.setItem('gsh-theme', next); } catch (e) {}
-            });
-        }
-    }
-
-    /* =====================================================================
        DIALOGS
        ===================================================================== */
     function initDialogs() {
@@ -550,7 +525,6 @@
        BOOT
        ===================================================================== */
     document.addEventListener('DOMContentLoaded', () => {
-        initTheme();
         splitChars();
         initReveal();
         initDialogs();
