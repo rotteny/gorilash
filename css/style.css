@@ -2,8 +2,8 @@
    GORILA SOFTWARE HOUSE — TEMA CLARO
    ========================================================================= */
 
-/* Paleta: Design System Gorila (ardosia + laranja). Fonte: gorila-wiki/design-system/tokens.json
-   Laranja so em CTA, links de texto e destaques pontuais (max ~5% da peca). */
+/* Paleta: Design System Gorila (ardosia + azul). Fonte: gorila-wiki/design-system/tokens.json
+   Azul so em CTA, links de texto e destaques pontuais (max ~5% da peca). */
 
 :root {
     color-scheme: light;
@@ -28,12 +28,12 @@
     --accent: #1D2325;
     --accent-dim: #2D3638;
 
-    --cta: #B84F00;
-    --cta-hover: #9A3F00;
+    --cta: #1177A3;
+    --cta-hover: #0F5F86;
     --on-cta: #FFFFFF;
-    --link: #9A3F00;
+    --link: #0F5F86;
     --link-hover: #1D2325;
-    --link-on-surface: #9A3F00;
+    --link-on-surface: #0E3A55;
     --link-on-surface-hover: #1D2325;
     --focus: #1D2325;
     --focus-on-surface: #1D2325;
@@ -85,7 +85,7 @@ a {
     transition: color var(--transition-fast);
 }
 
-/* Foco visível: anel de 3px na cor do texto (nunca o laranja, para aparecer também sobre o botão laranja) */
+/* Foco visível: anel de 3px na cor do texto (nunca o azul, para aparecer também sobre o botão azul) */
 :focus-visible {
     outline: 3px solid var(--focus);
     outline-offset: 2px;
@@ -1351,7 +1351,7 @@ a {
 
 .dialog-body h3:first-of-type { margin-top: 0.5rem; }
 
-/* Light: dialog em branco para o link laranja atingir AA (6.81:1) */
+/* Light: dialog em branco para o link azul atingir AA (7.00:1) */
 .institutional-dialog { background: var(--bg); }
 
 .dialog-body a {
