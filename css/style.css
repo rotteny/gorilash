@@ -1634,6 +1634,9 @@ a {
     white-space: nowrap;
 }
 
+/* .split-up define inline-block; containers flex precisam manter o flex (gap entre botões) */
+.hero-cta.split-up { display: flex; }
+
 .split-up.is-visible,
 .split-chars.is-visible .char {
     opacity: 1;
@@ -1741,7 +1744,7 @@ a {
 
     .hero-cta {
         flex-direction: column;
-        gap: 1.25rem;
+        gap: 0.75rem;
         width: 100%;
     }
 
@@ -1749,9 +1752,6 @@ a {
         width: 100%;
     }
 
-    .hero-cta .btn + .btn {
-        margin-top: 0.5rem;
-    }
 
     /* Estatísticas e Projetos */
     .stats-grid { grid-template-columns: 1fr; }
