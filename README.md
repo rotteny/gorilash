@@ -38,7 +38,7 @@ O repositório contém apenas o conteúdo do site (raiz = document root):
 │   │   ├── inteligencia-*.png     # painel, menções, autores (cliente, anonimizado)
 │   │   └── provedor-*.png         # Gorila SPO: painel, ordem de serviço, monitoramento
 │   └── logo-gorila3.jpg
-├── video/              # (legado, não utilizado)
+├── video/              # gorila-hero.mp4 (vídeo do hero)
 └── README.md
 ```
 
