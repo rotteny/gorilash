@@ -36,7 +36,7 @@ O repositório contém apenas o conteúdo do site (raiz = document root):
 │   │   ├── docassent-*.png        # assinar e revisar (signatário), dashboard, envelopes, assinatura (ambiente local, dados fictícios)
 │   │   ├── trackbase-*.png        # GUARDADOS SEM USO: case removido do portfólio por enquanto
 │   │   ├── inteligencia-*.png     # painel, menções, autores (cliente, anonimizado)
-│   │   └── provedor-*.png         # Gorila SPO: painel, ordem de serviço, monitoramento
+│   │   └── spo-*.png              # Gorila SPO: hub, CRM, financeiro, network
 │   └── logo-gorila3.jpg
 ├── video/              # gorila-hero.mp4 (vídeo do hero)
 └── README.md
